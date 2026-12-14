@@ -2,3 +2,4 @@ dsh/
 node_modules/
 *.tgz
 npm-debug.log*
+.session-inspection-*

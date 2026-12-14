@@ -1,9 +1,28 @@
 {
-  "name": "dsh-better-subagent",
+  "name": "@asdetycv1zzc/dsh-better-subagent",
   "version": "0.2.10",
-  "description": "Reusable native subagents and Team automation over a loopback REST API, with lightweight teammate listing, model selection, controlled messaging, and bounded transcripts.",
-  "private": true,
+  "description": "Reusable native subagents and Agent Teams automation for DeepSeek Harness",
+  "author": "AkiMisaka <jr@misaka.icu>",
+  "homepage": "https://github.com/asdetycv1zzc/dsh-better-subagent",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asdetycv1zzc/dsh-better-subagent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asdetycv1zzc/dsh-better-subagent/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "plugin",
+    "cordis",
+    "subagent",
+    "agent-teams"
+  ],
   "type": "module",
+  "main": "./index.js",
   "license": "MIT",
   "engines": {
     "node": ">=24.9.0",
@@ -38,8 +57,13 @@
     "locale/*.json",
     "icon.svg",
     "README.md",
+    "README.en.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
