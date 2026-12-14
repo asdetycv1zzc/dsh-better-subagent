@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-better-subagent
+      name: dsh-better-subagent
+      config: {}

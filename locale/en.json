@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Better subagents",
+    "description": "Manage reusable subagents and Team members with model selection, messaging, status and transcript queries; Team completion notices stay manual, and scripts can use a bearer-authenticated loopback REST API on 127.0.0.1:3007."
+  }
+}
